@@ -1,5 +1,9 @@
 # ShopEase - MERN E-Commerce Platform
 
+**Live demo:** https://backend-capstone-project-zeta.vercel.app
+
+**Backend API:** https://shopease-api-0gd2.onrender.com
+
 A full-stack e-commerce web application built with the MERN stack as a capstone project (Project 3: E-Commerce Platform).
 Customers browse products, manage a cart and wishlist, check out with a **simulated** payment flow and track orders.
 Admins manage categories, products, stock, orders and users from a dashboard.
@@ -101,4 +105,4 @@ User (with embedded addresses), Category, Product, Cart, Wishlist, Order (with a
 - Frontend: Vercel or Netlify (root directory `client`, build `npm run build`, output `dist`)
 
 ## Credits
-Product images from picsum.photos (placeholder images). Built with open-source libraries listed above.
+Product images from Pexels (free to use). Built with open-source libraries listed above.
